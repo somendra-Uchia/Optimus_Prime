@@ -1,0 +1,10 @@
+{
+  "assistant_name": "Optimus Prime",
+  "paths": {
+    "alarm_data": "Alam_data.txt",
+    "schedule": "schedule.txt"
+  },
+  "api_keys": {
+    "weather": ""
+  }
+}

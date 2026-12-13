@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Distribution / Build
+dist/
+build/
+*.spec
+*.exe
+
+# Local config
+API_KEY.txt
+
+# IDEs
+.vscode/
+.idea/
